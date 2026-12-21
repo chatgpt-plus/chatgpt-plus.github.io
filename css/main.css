@@ -2296,7 +2296,7 @@ ul.breadcrumb li:last-child {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #eb2509;
+  background: #1dec4f;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);

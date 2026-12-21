@@ -5,15 +5,15 @@
 
 本文就分享一下本人(以及若干ChatGPT Plus爱好者+群友)亲测有效的ChatGPT Plus付费版升级流程。注册门槛说实话有点高，不过总结起来其实就下面4个步骤：
 
-这里简单说，欧易是港股上市，国内最大的交易所，Depay是最大的虚拟信用卡公司。
+这里简单说，欧易是港股上市，国内最大的交易所，以前大家常用 Depay/Dupay，现在更建议开 Gate Card；备用卡可以去 ucard.vip 这个 U 卡集市再注册。
 
 ## 二、实操步骤
 
 要完成上述4个步骤，你需要提前准备好：
 
 1.  注册1个可用的ChatGPT账号
-2.  注册1个虚拟交易平台[欧易账号](https://www.cnouyi.care/join/76527935)(没得选，国内安全的只有它)
-3.  申请1张虚拟信用卡(选[Depay](https://depay.depay.one/web-app/register-h5?invitCode=920750&lang=zh-cn)，群里小伙伴都是用它)
+2.  注册1个虚拟交易平台[欧易账号](https://www.btmwjnxqvkf.org/join/74873351)(没得选，国内安全的只有它)
+3.  申请1张虚拟信用卡(选[Gate Card](https://app.bxjddjt.com/card/application?ref=A1ERAQ&ref_type=130&channel=17&currency=USD)，群里新开卡的小伙伴都在用它)
 4.  能正常访问ChatGPT的**科学**上网条件（一定要选美国的代理节点）
 
 ### 1、申请ChatGPT账号
@@ -26,11 +26,11 @@
 
 ### 2、申请欧易账号完成USDT充值
 
-因为Depay不接受人民币直接充值，所以我们必须借助交易所平台，来完成人民币—USDT—USD美元的兑换过程，等Depay账户里有USD美元了再充值。这里，对USDT不熟悉的朋友我说一下，USDT是虚拟货币泰达币，跟USD锚定的，安全不用担心。
+因为 Gate Card 不接受人民币直接充值，所以我们必须借助交易所平台，来完成人民币—USDT—USD美元的兑换过程，等 Gate Card 里有美元余额了再给 ChatGPT 充值。这里，对USDT不熟悉的朋友我说一下，USDT是虚拟货币泰达币，跟USD锚定的，安全不用担心。
 
-关于交易所，咱国内用户，受前两年国家整顿的政策影响，当下国家支持并且靠谱的大交易所目前就仅剩下[欧易](https://www.cnouyi.care/join/76527935)一家独大了，咱没得选，乖乖注册一个欧易账号就好。
+关于交易所，咱国内用户，受前两年国家整顿的政策影响，当下国家支持并且靠谱的大交易所目前就仅剩下[欧易](https://www.btmwjnxqvkf.org/join/74873351)一家独大了，咱没得选，乖乖注册一个欧易账号就好。
 
-[点击这里-->跳转官网注册欧易账号](https://www.cnouyi.care/join/76527935)
+[点击这里-->跳转官网注册欧易账号](https://www.btmwjnxqvkf.org/join/74873351)
 
 等待欧易账号注册好，下载并安装APP，安装过程中如果系统提示有安全风险，不必理会，对于虚拟货币，系统都会误报，咱们这是正规官网下载的，哪来的风险，忽略就好。
 
@@ -38,35 +38,35 @@
 
 ![](https://oscimg.oschina.net/oscnet/up-2a9d732c84e874c7b4fde420a0196c14e89.png)
 
-### 3、申请虚拟信用卡Depay
+### 3、申请虚拟信用卡 Gate Card
 
-#### 1) 什么是Depay
+#### 1) 什么是 Gate Card
 
 首先，ChatGPT要求必须美国的信用卡，咱们国内的双币卡、全币卡都不能用。
 
-不用说，对于国内没有美国当地信用卡的小伙伴，肯定选赫赫有名的[Depay](https://depay.depay.one/web-app/register-h5?invitCode=920750&lang=zh-cn)美国虚拟信用卡。
+不用说，对于国内没有美国当地信用卡的小伙伴，现在更建议选 [Gate Card](https://app.bxjddjt.com/card/application?ref=A1ERAQ&ref_type=130&channel=17&currency=USD)。如果还要多开几张备用卡，去 [ucard.vip](https://ucard.vip) 对比即可。
 
-#### 2)  注册Depay账号
+#### 2) 注册 Gate 账号并申请 Gate Card
 
-[点此注册Depay账号](https://depay.depay.one/web-app/register-h5?invitCode=920750&lang=zh-cn)，可以用邮箱或者手机号，我本人选的谷歌邮箱注册，如果验证码没收到很可能在垃圾箱里。账号注册成功后，会让你下载它们的App安装，苹果手机需要登录海外的Apple账号，安卓手机可以直接下载apk安装，我下载的是depay1.2.4.apk版本。耐心等待APP安装完毕，用刚刚注册的账号和密码登录Depay。
+[点此申请 Gate Card](https://app.bxjddjt.com/card/application?ref=A1ERAQ&ref_type=130&channel=17&currency=USD)，先注册 Gate 账号并完成二级 KYC。App 请更新到最新版，网页端从【买币】进入 Gate Card，卡片姓名和地址都填拼音。想多开几张备用卡，去 [ucard.vip](https://ucard.vip) 这个 U 卡集市再注册。
 
 #### 3) 申请第一张卡
 
 点击界面左上角的“申请卡”开通虚拟信用卡，开卡的时候可以选0开卡费的，也可以选10USDT开卡费的，区别是0开卡费的需要你完成KYC认证，通俗点说就是需要你上传身份证(国内身份证没问题)认证，建议开通0开卡费的长期使用。
 
-卡开通后，可以往Depay里充值USDT ，这一步在接下去的第4小章节会讲到，需要用到前面注册的[欧易账号](https://www.cnouyi.care/join/76527935)来充值USDT。
+卡开通后，可以往 Gate 账户充值 USDT，再转入 Gate Card。这一步在接下去的第4小章节会讲到，需要用到前面注册的[欧易账号](https://www.btmwjnxqvkf.org/join/74873351)来买 USDT。
 
 ![](https://oscimg.oschina.net/oscnet/up-1d3de73909484fcbfc9292bb0730beab538.png)
 
 #### 4) 给钱包充值USDT
 
-1.  打开Depay App钱包，找到钱包——USDT——充币——复制你的充值地址，确认屏幕上显示主网是TRC20，充值地址千万不要复制错，比如我的Depay钱包的USDT充值地址是**TKeiEjFBDyJTAb89YhFDQCyFfLjiZJt55Z**。
+1.  打开 Gate App，找到资产——充值——USDT，复制充值地址，网络和欧易提币网络保持一致，千万不要复制错。
 
 ![](https://oscimg.oschina.net/oscnet/up-82e348bab301dfa8334a30c7a219b8c0cf3.png)
 
 2\. 打开上面第2步注册的欧易App，找到首页——资产——提币——USDT——链上提币，
 
-提币地址填Depay钱包里的充值地址，这里我填**TKeiEjFBDyJTAb89YhFDQCyFfLjiZJt55Z**，
+提币地址填 Gate 的 USDT 充值地址，
 
 提币网络选**TRC20** (千万不能选错，否则到不了账)，
 
@@ -76,15 +76,15 @@
 
 ![](https://oscimg.oschina.net/oscnet/up-0d7ba5037192585aa9445faf012096db4a3.png)
 
-3. 欧易提现到Depay成功后，点击Depay App钱包——兑换，将所有的USDT都兑换成USD美元
+3. 欧易提现到 Gate 成功后，把 USDT 划转到 Gate Pay / 支付账户
 
 ![](https://oscimg.oschina.net/oscnet/up-f649e381e16c355708aca092992a856e78a.png)
 
-4. 点击Depay App首页的To Card，将兑换的美元存入卡中，到此，Depay充值大功告成。
+4. 打开 Gate Card，点击充值，把美元充进卡中，到此 Gate Card 充值大功告成。
 
 **📢📢📢****注意**
 
-需要注意的是，新注册的欧易用户默认完成身份认证后，需要等待24小时才可以提现，如果你着急提现到Depay，你也可以找代充，他们一般会按照汇率1:8给你充，收点劳务费。不是很急的话建议等24小时，没必要花这冤枉钱。
+需要注意的是，新注册的欧易用户默认完成身份认证后，需要等待24小时才可以提现，如果你着急提现到 Gate，也可以找人工客服问问能不能解除等待。不是很急的话建议等24小时，没必要花这冤枉钱。
 
 ## 三、开通ChatGPT Plus
 
@@ -138,7 +138,7 @@
 
 1.  如何取消ChatGPT Plus的自动订阅？
 
-上面说过，我们的Depay信用卡其实没有透支功能，只是相当于借记卡，理论上说只要你不往卡里充钱，其实不必担心下个月被扣款。不过，保险起见，你还是可以取消自动订阅，方法是：
+上面说过，我们的 Gate Card 其实没有透支功能，只是相当于借记卡，理论上说只要你不往卡里充钱，其实不必担心下个月被扣款。不过，保险起见，你还是可以取消自动订阅，方法是：
 
 打开ChatGPT首页并登录——左下角——My Account——Manage My Subscription——Cancel Plan
 

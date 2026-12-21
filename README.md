@@ -12,7 +12,7 @@
 要完成上述4个步骤，你需要提前准备好：
 
 1.  注册1个可用的ChatGPT账号
-2.  注册1个虚拟交易平台[欧易账号](https://www.btmwjnxqvkf.org/join/74873351)(没得选，国内安全的只有它)
+2.  注册1个虚拟交易平台[欧易账号](https://www.mitxcqvwnhj.com/join/18639032)(没得选，国内安全的只有它)
 3.  申请1张虚拟信用卡(选[Gate Card](https://app.bxjddjt.com/card/application?ref=A1ERAQ&ref_type=130&channel=17&currency=USD)，群里新开卡的小伙伴都在用它)
 4.  能正常访问ChatGPT的**科学**上网条件（一定要选美国的代理节点）
 
@@ -28,9 +28,9 @@
 
 因为 Gate Card 不接受人民币直接充值，所以我们必须借助交易所平台，来完成人民币—USDT—USD美元的兑换过程，等 Gate Card 里有美元余额了再给 ChatGPT 充值。这里，对USDT不熟悉的朋友我说一下，USDT是虚拟货币泰达币，跟USD锚定的，安全不用担心。
 
-关于交易所，咱国内用户，受前两年国家整顿的政策影响，当下国家支持并且靠谱的大交易所目前就仅剩下[欧易](https://www.btmwjnxqvkf.org/join/74873351)一家独大了，咱没得选，乖乖注册一个欧易账号就好。
+关于交易所，咱国内用户，受前两年国家整顿的政策影响，当下国家支持并且靠谱的大交易所目前就仅剩下[欧易](https://www.mitxcqvwnhj.com/join/18639032)一家独大了，咱没得选，乖乖注册一个欧易账号就好。
 
-[点击这里-->跳转官网注册欧易账号](https://www.btmwjnxqvkf.org/join/74873351)
+[点击这里-->跳转官网注册欧易账号](https://www.mitxcqvwnhj.com/join/18639032)
 
 等待欧易账号注册好，下载并安装APP，安装过程中如果系统提示有安全风险，不必理会，对于虚拟货币，系统都会误报，咱们这是正规官网下载的，哪来的风险，忽略就好。
 
@@ -54,7 +54,7 @@
 
 点击界面左上角的“申请卡”开通虚拟信用卡，开卡的时候可以选0开卡费的，也可以选10USDT开卡费的，区别是0开卡费的需要你完成KYC认证，通俗点说就是需要你上传身份证(国内身份证没问题)认证，建议开通0开卡费的长期使用。
 
-卡开通后，可以往 Gate 账户充值 USDT，再转入 Gate Card。这一步在接下去的第4小章节会讲到，需要用到前面注册的[欧易账号](https://www.btmwjnxqvkf.org/join/74873351)来买 USDT。
+卡开通后，可以往 Gate 账户充值 USDT，再转入 Gate Card。这一步在接下去的第4小章节会讲到，需要用到前面注册的[欧易账号](https://www.mitxcqvwnhj.com/join/18639032)来买 USDT。
 
 ![](https://oscimg.oschina.net/oscnet/up-1d3de73909484fcbfc9292bb0730beab538.png)
 

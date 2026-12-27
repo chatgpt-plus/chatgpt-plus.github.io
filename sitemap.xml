@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://chatgpt-plus.github.io/2027-short-bz-327c0a/</loc>
+    
+    <lastmod>2026-12-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://chatgpt-plus.github.io/2027-short-coin-3728d4/</loc>
     
     <lastmod>2026-12-27</lastmod>
@@ -227,16 +236,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/sora-openai/</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/takeoffchat-gpt4/</loc>
+    <loc>https://chatgpt-plus.github.io/chatgpt/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -263,7 +263,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/chatgpt/</loc>
+    <loc>https://chatgpt-plus.github.io/sora-openai/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -272,16 +272,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/chatgpt-daichong/</loc>
-    
-    <lastmod>2026-12-21</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/chatgpt-fenghao/</loc>
+    <loc>https://chatgpt-plus.github.io/takeoffchat-gpt4/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -308,7 +299,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/chatgpt-tiaojiao/</loc>
+    <loc>https://chatgpt-plus.github.io/chatgpt-daichong/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -326,7 +317,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/chatgpt-rumen-to-jingtong-02-jichuzhishi/</loc>
+    <loc>https://chatgpt-plus.github.io/chatgpt-fenghao/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -336,6 +327,24 @@
   
   <url>
     <loc>https://chatgpt-plus.github.io/chatgpt-rumen-to-jingtong-01-jianjie/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/chatgpt-rumen-to-jingtong-02-jichuzhishi/</loc>
+    
+    <lastmod>2026-12-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/chatgpt-tiaojiao/</loc>
     
     <lastmod>2026-12-21</lastmod>
     
@@ -423,7 +432,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/A%E8%82%A1%E5%81%9A%E7%A9%BA%E6%95%99%E7%A8%8B/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/%E7%BE%8E%E8%82%A1%E5%81%9A%E7%A9%BA/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -437,7 +446,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/META/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/NFLX/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -451,14 +460,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/%E7%BE%8E%E8%82%A1%E5%81%9A%E7%A9%BA/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/A%E8%82%A1%E5%81%9A%E7%A9%BA%E6%95%99%E7%A8%8B/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/NFLX/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/META/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -472,21 +481,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/MSFT/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/ZHIPU/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://chatgpt-plus.github.io/tags/SOFTBANK/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/MSFT/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -500,7 +502,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/ChatGPT%E5%B7%A5%E4%BD%9C%E6%8F%90%E6%95%88/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/ChatGPT%E6%8F%90%E9%97%AE%E6%8A%80%E5%B7%A7/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -528,7 +530,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/ChatGPT%E6%8F%90%E9%97%AE%E6%8A%80%E5%B7%A7/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/ZHIPU/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/ChatGPT%E5%B7%A5%E4%BD%9C%E6%8F%90%E6%95%88/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -591,20 +600,6 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/ChatGPT/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/Claude/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://chatgpt-plus.github.io/tags/chatgpt%E4%BB%A3%E5%85%85/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -627,6 +622,20 @@
   
   <url>
     <loc>https://chatgpt-plus.github.io/tags/chatgpt-u%E5%8D%A1/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/ChatGPT/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/Claude/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -662,34 +671,6 @@
   
   <url>
     <loc>https://chatgpt-plus.github.io/tags/%E8%96%85%E7%BE%8A%E6%AF%9B/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/PS-25-1-AI/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/PS-25-1%E7%A0%B4%E8%A7%A3/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/%E5%88%9B%E6%88%90%E5%BC%8F%E5%A1%AB%E5%85%85/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/%E7%94%9F%E6%88%90%E5%BC%8F%E5%A1%AB%E5%85%85/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -738,6 +719,13 @@
   </url>
   
   <url>
+    <loc>https://chatgpt-plus.github.io/tags/rockflow/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://chatgpt-plus.github.io/tags/GPT-4-%E5%9B%BD%E5%86%85/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -753,6 +741,34 @@
   
   <url>
     <loc>https://chatgpt-plus.github.io/tags/GLW/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/PS-25-1-AI/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/PS-25-1%E7%A0%B4%E8%A7%A3/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/%E5%88%9B%E6%88%90%E5%BC%8F%E5%A1%AB%E5%85%85/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/%E7%94%9F%E6%88%90%E5%BC%8F%E5%A1%AB%E5%85%85/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -780,13 +796,6 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/XAG/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://chatgpt-plus.github.io/tags/EWY/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -794,14 +803,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/PDD/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/BZ/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/WDC/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/PDD/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -829,7 +838,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/CXMT/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/WDC/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/XAG/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -843,7 +859,21 @@
   </url>
   
   <url>
+    <loc>https://chatgpt-plus.github.io/tags/ANTHROPIC/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://chatgpt-plus.github.io/tags/COIN/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/CXMT/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -857,21 +887,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/ANTHROPIC/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://chatgpt-plus.github.io/tags/DRAM/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/rockflow/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

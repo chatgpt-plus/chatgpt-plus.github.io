@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://chatgpt-plus.github.io/2027-buy-intu-9ce1cd/</loc>
+    
+    <lastmod>2027-01-01</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://chatgpt-plus.github.io/2027-short-gme-2d987d/</loc>
     
     <lastmod>2026-12-31</lastmod>
@@ -636,20 +645,6 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/A%E8%82%A1%E5%81%9A%E7%A9%BA%E6%95%99%E7%A8%8B/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/META/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://chatgpt-plus.github.io/tags/INTC/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -658,6 +653,20 @@
   
   <url>
     <loc>https://chatgpt-plus.github.io/tags/MSFT/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/A%E8%82%A1%E5%81%9A%E7%A9%BA%E6%95%99%E7%A8%8B/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/META/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -986,6 +995,13 @@
   </url>
   
   <url>
+    <loc>https://chatgpt-plus.github.io/tags/INTU/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://chatgpt-plus.github.io/tags/AIOPENAI/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -1000,14 +1016,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/EWY/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/MSTR/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/BZ/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/EWY/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1021,7 +1037,21 @@
   </url>
   
   <url>
+    <loc>https://chatgpt-plus.github.io/tags/BZ/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://chatgpt-plus.github.io/tags/APPL/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/GME/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1042,14 +1072,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/WDC/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/PDD/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/PDD/</loc>
+    <loc>https://chatgpt-plus.github.io/tags/WDC/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1077,28 +1107,14 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/MRVL/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/MSTR/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/GME/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://chatgpt-plus.github.io/tags/CXMT/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/MRVL/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1112,28 +1128,7 @@
   </url>
   
   <url>
-    <loc>https://chatgpt-plus.github.io/tags/COIN/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/CRCL/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://chatgpt-plus.github.io/tags/GIGADEV/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://chatgpt-plus.github.io/tags/ANTHROPIC/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1147,7 +1142,21 @@
   </url>
   
   <url>
+    <loc>https://chatgpt-plus.github.io/tags/CRCL/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://chatgpt-plus.github.io/tags/KO/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/ANTHROPIC/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1176,6 +1185,13 @@
   
   <url>
     <loc>https://chatgpt-plus.github.io/tags/QQQ/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://chatgpt-plus.github.io/tags/COIN/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
